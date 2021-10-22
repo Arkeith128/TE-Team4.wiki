@@ -1,0 +1,1 @@
+SOP How to Configure AWS Service Accounts (AWS IAM)
