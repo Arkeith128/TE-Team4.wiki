@@ -2,5 +2,7 @@
 
 1. Create Repo
 
-1. Give Access to repo
+2. Give Access to repo
+
+3. Create Jenkins Webhook (To automatically build when we commit changes)
 
