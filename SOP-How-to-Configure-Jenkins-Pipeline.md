@@ -14,4 +14,4 @@
     - Created Team4 folder
     - Made Freestyle Project
     - Github SCM: https://github.com/Arkeith128/TE-Team4.git
-    - Configured project to point to AWS BeanStalk and S3
+    - Configured project to point to our BeanStalk environment and S3 bucket
