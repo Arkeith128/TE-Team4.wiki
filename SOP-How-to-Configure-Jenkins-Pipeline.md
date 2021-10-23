@@ -10,8 +10,8 @@
 2. Configure Jenkins
   - Inserted IAM Access Keys for AWS Beanstalk
 
-3. Setup Build Job
+3. Create Build Job
   - Created Team4 folder
   - Made Freestyle Project
   - Github SCM: https://github.com/Arkeith128/TE-Team4.git
-  - Pointed project to AWS BeanStalk and S3
+  - Configured project to point to AWS BeanStalk and S3
