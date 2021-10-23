@@ -1,8 +1,8 @@
 # SOP - How to Configure Jenkins Pipeline
 
 1. Installed Plugins
-  - AWS Elastic Beanstalk Publisher Plugin
-  - Gradle (Optional)
+    - AWS Elastic Beanstalk Publisher Plugin
+    - Gradle (Optional)
   - Maven (Optional)
   - Github (Optional)
   - SSH Plugin
