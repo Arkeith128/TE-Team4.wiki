@@ -28,12 +28,24 @@ Jenkins required access to bean stalk in order to be able to deploy the applicat
 
    #### Note... your user account will not have any permissions, but we will take care of this in the next steps.
 
+1. Make sure to copy the "Access key ID", and "Secret access key" for later use.
+
+1. Click, "Close"
+
 ### Create Group:
+
+1. Click, "User groups".
 
 1. Click, "Create group".
 
-1. Create a name for the new group in the, "Group name" dialog box: i.e. `jenkinsbeanstalk-gp`.
+1. Create a name for the new group in the, "User group name" dialog box: i.e. `jenkinsbeanstalk-gp`.
 
-1. Type, `bean` in the the search bar next to "filter polices". Select the policy name, "AdministratorAccess-AWSElasticBeanstalk" then select, "Create group".
+1. Locate the name of your i.e. `jenkins-src` account to add to the, "Add users to the group - Optional"
 
-1. 
+1. Type, `bean` in the the search bar under to "Attach permissions policies - Optional". 
+
+1. Select the policy name, "AdministratorAccess-AWSElasticBeanstalk".
+
+1. Select, "Create group".
+
+### All done!
