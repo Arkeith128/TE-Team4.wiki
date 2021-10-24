@@ -1,10 +1,19 @@
-# SOP - How to set up Build Server using Jenkins
+## SOP - How to set up Build Server using Jenkins
 
+### Create/Configure - AWS EC2
 
-Configure security group for the following ports:
+1. Select Amazon Linux 
 
-* 8080
-* 22
+1. Use all the default settings when configuring the server.
+
+1. Download the .pem file.
+
+1. 
+
+1. Configure security group for the following ports:
+
+   * 8080
+   * 22
 
 
 Please Follow instructions on this webpage: 
