@@ -1,3 +1,19 @@
+## Day 2 - Logs
+
+### Terraform:
+
+Terraform would be the direction we will go to spin up and configure our resources in AWS.
+
+* Pros: 
+
+  Our code for the most part would be our documentation for everything that we did
+
+* Cons:
+
+### Cloud Formation:
+
+Should our Terraform plans fail Cloud Formation was to be the backup.
+
 Cloud Formation as backup if Terraform fails. 
 
 Terraform link shared by Chris: https://learn.hashicorp.com/tutorials/terraform/aws-build
